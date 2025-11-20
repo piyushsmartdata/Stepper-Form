@@ -1,0 +1,237 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|c:\\users\\piyushraut\\desktop\\stepper form assignment\\stepperformapplication\\stepperformapplication\\stepperformapplication\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|solutionrelative:stepperformapplication\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|c:\\users\\piyushraut\\desktop\\stepper form assignment\\stepperformapplication\\stepperformapplication\\stepperformapplication\\controllers\\formcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|solutionrelative:stepperformapplication\\controllers\\formcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|c:\\users\\piyushraut\\desktop\\stepper form assignment\\stepperformapplication\\stepperformapplication\\stepperformapplication\\entities\\applicationdraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|solutionrelative:stepperformapplication\\entities\\applicationdraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|c:\\users\\piyushraut\\desktop\\stepper form assignment\\stepperformapplication\\stepperformapplication\\stepperformapplication\\entities\\finalsubmission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|solutionrelative:stepperformapplication\\entities\\finalsubmission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|c:\\users\\piyushraut\\desktop\\stepper form assignment\\stepperformapplication\\stepperformapplication\\stepperformapplication\\entities\\submitformrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|solutionrelative:stepperformapplication\\entities\\submitformrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|c:\\users\\piyushraut\\desktop\\stepper form assignment\\stepperformapplication\\stepperformapplication\\stepperformapplication\\entities\\uploaddocumentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|solutionrelative:stepperformapplication\\entities\\uploaddocumentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|c:\\users\\piyushraut\\desktop\\stepper form assignment\\stepperformapplication\\stepperformapplication\\stepperformapplication\\services\\iformservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|solutionrelative:stepperformapplication\\services\\iformservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|c:\\users\\piyushraut\\desktop\\stepper form assignment\\stepperformapplication\\stepperformapplication\\stepperformapplication\\services\\formservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|solutionrelative:stepperformapplication\\services\\formservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|c:\\users\\piyushraut\\desktop\\stepper form assignment\\stepperformapplication\\stepperformapplication\\stepperformapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|solutionrelative:stepperformapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|c:\\users\\piyushraut\\desktop\\stepper form assignment\\stepperformapplication\\stepperformapplication\\stepperformapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|solutionrelative:stepperformapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|c:\\users\\piyushraut\\desktop\\stepper form assignment\\stepperformapplication\\stepperformapplication\\stepperformapplication\\migrations\\20251111180521_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|solutionrelative:stepperformapplication\\migrations\\20251111180521_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|c:\\users\\piyushraut\\desktop\\stepper form assignment\\stepperformapplication\\stepperformapplication\\stepperformapplication\\stepperformapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|solutionrelative:stepperformapplication\\stepperformapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|c:\\users\\piyushraut\\desktop\\stepper form assignment\\stepperformapplication\\stepperformapplication\\stepperformapplication\\migrations\\20251112045255_changes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B45F922-476D-4132-8F96-07130886C85E}|StepperFormApplication\\StepperFormApplication.csproj|solutionrelative:stepperformapplication\\migrations\\20251112045255_changes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FinalSubmission.cs",
+              "DocumentMoniker": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Entities\\FinalSubmission.cs",
+              "RelativeDocumentMoniker": "StepperFormApplication\\Entities\\FinalSubmission.cs",
+              "ToolTip": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Entities\\FinalSubmission.cs",
+              "RelativeToolTip": "StepperFormApplication\\Entities\\FinalSubmission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T17:56:35.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SubmitFormRequest.cs",
+              "DocumentMoniker": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Entities\\SubmitFormRequest.cs",
+              "RelativeDocumentMoniker": "StepperFormApplication\\Entities\\SubmitFormRequest.cs",
+              "ToolTip": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Entities\\SubmitFormRequest.cs",
+              "RelativeToolTip": "StepperFormApplication\\Entities\\SubmitFormRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T03:04:09.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDraft.cs",
+              "DocumentMoniker": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Entities\\ApplicationDraft.cs",
+              "RelativeDocumentMoniker": "StepperFormApplication\\Entities\\ApplicationDraft.cs",
+              "ToolTip": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Entities\\ApplicationDraft.cs",
+              "RelativeToolTip": "StepperFormApplication\\Entities\\ApplicationDraft.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T17:55:43.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormController.cs",
+              "DocumentMoniker": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Controllers\\FormController.cs",
+              "RelativeDocumentMoniker": "StepperFormApplication\\Controllers\\FormController.cs",
+              "ToolTip": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Controllers\\FormController.cs",
+              "RelativeToolTip": "StepperFormApplication\\Controllers\\FormController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T17:54:52.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Context\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "StepperFormApplication\\Context\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Context\\ApplicationDbContext.cs",
+              "RelativeToolTip": "StepperFormApplication\\Context\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T17:54:09.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UploadDocumentRequest.cs",
+              "DocumentMoniker": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Entities\\UploadDocumentRequest.cs",
+              "RelativeDocumentMoniker": "StepperFormApplication\\Entities\\UploadDocumentRequest.cs",
+              "ToolTip": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Entities\\UploadDocumentRequest.cs",
+              "RelativeToolTip": "StepperFormApplication\\Entities\\UploadDocumentRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T17:57:11.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IFormService.cs",
+              "DocumentMoniker": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Services\\IFormService.cs",
+              "RelativeDocumentMoniker": "StepperFormApplication\\Services\\IFormService.cs",
+              "ToolTip": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Services\\IFormService.cs",
+              "RelativeToolTip": "StepperFormApplication\\Services\\IFormService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T17:58:28.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormService.cs",
+              "DocumentMoniker": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Services\\FormService.cs",
+              "RelativeDocumentMoniker": "StepperFormApplication\\Services\\FormService.cs",
+              "ToolTip": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Services\\FormService.cs",
+              "RelativeToolTip": "StepperFormApplication\\Services\\FormService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwB8AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T17:58:06.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Program.cs",
+              "RelativeDocumentMoniker": "StepperFormApplication\\Program.cs",
+              "ToolTip": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Program.cs",
+              "RelativeToolTip": "StepperFormApplication\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:02:05.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20251112045255_changes.cs",
+              "DocumentMoniker": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Migrations\\20251112045255_changes.cs",
+              "RelativeDocumentMoniker": "StepperFormApplication\\Migrations\\20251112045255_changes.cs",
+              "ToolTip": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Migrations\\20251112045255_changes.cs",
+              "RelativeToolTip": "StepperFormApplication\\Migrations\\20251112045255_changes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T04:52:55.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\appsettings.json",
+              "RelativeDocumentMoniker": "StepperFormApplication\\appsettings.json",
+              "ToolTip": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\appsettings.json",
+              "RelativeToolTip": "StepperFormApplication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-11T18:03:40.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20251111180521_initial.cs",
+              "DocumentMoniker": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Migrations\\20251111180521_initial.cs",
+              "RelativeDocumentMoniker": "StepperFormApplication\\Migrations\\20251111180521_initial.cs",
+              "ToolTip": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\Migrations\\20251111180521_initial.cs",
+              "RelativeToolTip": "StepperFormApplication\\Migrations\\20251111180521_initial.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:05:21.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StepperFormApplication.csproj",
+              "DocumentMoniker": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication.csproj",
+              "RelativeDocumentMoniker": "StepperFormApplication\\StepperFormApplication.csproj",
+              "ToolTip": "C:\\Users\\piyushraut\\Desktop\\Stepper Form Assignment\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication\\StepperFormApplication.csproj",
+              "RelativeToolTip": "StepperFormApplication\\StepperFormApplication.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-11T17:53:20.539Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
